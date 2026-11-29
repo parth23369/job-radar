@@ -1,0 +1,171 @@
+[
+ {
+  "uid": "adzuna:5981949988",
+  "source": "Adzuna",
+  "company": "Prajakta Jobs",
+  "title": "Urgent Job Opening For Embedded",
+  "location": "Pune, Maharashtra",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5981949988?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-11-28T22:36:34Z",
+  "salary": {
+   "min": 1200000,
+   "max": 3600000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 12.000000000000002,
+   "max": 36
+  },
+  "enriched": {
+   "id": "2",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "RISC-V",
+    "GPU",
+    "Hardware simulation",
+    "Modeling",
+    "Verification",
+    "Embedded C/C++"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Design and develop features for next‑gen RISC‑V GPU controllers."
+  }
+ },
+ {
+  "uid": "adzuna:5981958710",
+  "source": "Adzuna",
+  "company": "Mantras2Success",
+  "title": "Python Developer",
+  "location": "Ahmedabad, Gujarat",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5981958710?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-11-28T22:43:23Z",
+  "salary": {
+   "min": 3600000,
+   "max": 4320000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 36,
+   "max": 43.2
+  },
+  "enriched": {
+   "id": "3",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Django",
+    "REST APIs",
+    "Git",
+    "AWS"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Develop Python‑Django applications and RESTful APIs for internal and partner use."
+  }
+ },
+ {
+  "uid": "adzuna:5981952745",
+  "source": "Adzuna",
+  "company": "Prajakta Jobs",
+  "title": "Urgent Job Opening For Mean Stack Developer",
+  "location": "India",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5981952745?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-11-28T22:38:53Z",
+  "salary": {
+   "min": 1200000,
+   "max": 3600000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 12.000000000000002,
+   "max": 36
+  },
+  "enriched": {
+   "id": "4",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "REST APIs",
+    "Microservices",
+    "12 factor app",
+    "HTML/CSS/JavaScript",
+    "DevSecOps",
+    "CI/CD",
+    "GitHub Actions",
+    "Jenkins",
+    "Azure DevOps",
+    "Unit tests",
+    "Database engineering"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build and maintain mean‑stack microservices with CI/CD and front‑end integration."
+  }
+ },
+ {
+  "uid": "adzuna:5981789126",
+  "source": "Adzuna",
+  "company": "VY SYSTEMS PRIVATE LIMITED",
+  "title": "Databricks Developer",
+  "location": "India",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5981789126?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-11-28T18:44:51Z",
+  "salary": {
+   "min": 1500000,
+   "max": 2700000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 15.000000000000002,
+   "max": 27.000000000000004
+  },
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Databricks",
+    "Databricks Genie",
+    "Azure Databricks",
+    "AI/BI",
+    "Data engineering",
+    "Scalable data pipelines",
+    "Large datasets"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build and maintain scalable data pipelines and AI-driven analytics solutions on Azure Databricks."
+  }
+ }
+]
