@@ -1,0 +1,640 @@
+[
+ {
+  "uid": "adzuna:5997875053",
+  "source": "Adzuna",
+  "company": "Recruiting Bond",
+  "title": "GenAI Engineer â Agentic AI (Algorithm, Product & Engineering)",
+  "location": "Bangalore, Karnataka",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5997875053?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-10T18:48:55Z",
+  "salary": {
+   "min": 2000000,
+   "max": 5000000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 20,
+   "max": 50.00000000000001
+  },
+  "enriched": {
+   "id": "0",
+   "level": "mid",
+   "yoe_min": 3,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Generative AI",
+    "LLMs",
+    "RAG"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Designs and builds GenAI solutions for industrial machine insights."
+  }
+ },
+ {
+  "uid": "adzuna:5996912898",
+  "source": "Adzuna",
+  "company": "Arohana Tech Solutions Private Limited",
+  "title": "Net FullStack Developer",
+  "location": "Bangalore, Karnataka",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5996912898?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-10T09:52:30Z",
+  "salary": {
+   "min": 2500000,
+   "max": 2800000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 25.000000000000004,
+   "max": 28.000000000000004
+  },
+  "enriched": {
+   "id": "3",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    ".NET",
+    "C#",
+    "React",
+    "Python"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Builds full‑stack applications using .NET, React, and Python."
+  }
+ },
+ {
+  "uid": "greenhouse:twilio:8003041",
+  "source": "Greenhouse",
+  "company": "Twilio",
+  "title": "Software Engineer (L2), Applied Search",
+  "location": "Remote - India",
+  "isRemote": true,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
+  "postedAt": "2026-12-10T07:00:37-05:00",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "entry",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Hands‑on coding and support for prototype development in Twilio’s incubation team."
+  }
+ },
+ {
+  "uid": "smartrecruiters:NielsenIQ:744000166376773",
+  "source": "SmartRecruiters",
+  "company": "NielsenIQ",
+  "title": "Data Scientist",
+  "location": "Vadodara, GJ, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166376773",
+  "postedAt": "2026-12-10T06:36:14.506Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "3",
+   "level": "mid",
+   "yoe_min": 2,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Statistical inference",
+    "Survey-based research",
+    "Data mining",
+    "Microsoft Office"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Designs and analyzes retail index data science projects for NielsenIQ."
+  }
+ },
+ {
+  "uid": "smartrecruiters:LinkedIn3:744000166442664",
+  "source": "SmartRecruiters",
+  "company": "LinkedIn",
+  "title": "Software Engineer - Fullstack (HRIS)",
+  "location": "Bengaluru, KA, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+  "postedAt": "2026-12-10T13:11:58.591Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "4",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Distributed applications",
+    "Synchronous design patterns",
+    "Asynchronous design patterns",
+    "Cloud technologies",
+    "Generative AI",
+    "Agentic AI",
+    "Cloud-native frameworks"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Builds scalable, AI‑powered integration solutions for LinkedIn’s enterprise ecosystem."
+  }
+ },
+ {
+  "uid": "smartrecruiters:LinkedIn3:744000166442369",
+  "source": "SmartRecruiters",
+  "company": "LinkedIn",
+  "title": "Software Engineer- Integration Engineer",
+  "location": "Bengaluru, KA, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442369",
+  "postedAt": "2026-12-10T13:06:18.435Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Workday",
+    "HR integrations",
+    "AI",
+    "Cloud-native",
+    "Generative AI",
+    "Agentic AI"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Design and deploy AI-powered integration solutions between Workday and enterprise applications."
+  }
+ },
+ {
+  "uid": "ashby:supabase:b75ba81e-54cc-4393-a575-bc41776b0113",
+  "source": "Ashby",
+  "company": "Supabase",
+  "title": "Software Engineer - Spark (APAC)",
+  "location": "Remote, APAC",
+  "isRemote": true,
+  "country": null,
+  "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+  "applyUrl": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113/application",
+  "postedAt": "2026-12-10T10:41:47.265+00:00",
+  "salary": null,
+  "where": "remote",
+  "lpa": null,
+  "enriched": {
+   "id": "3",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Rust",
+    "SQLite",
+    "PostgreSQL",
+    "PostgREST",
+    "Auth",
+    "API",
+    "CLI"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Develop a lightweight Supabase implementation in Rust for embedded use."
+  }
+ },
+ {
+  "uid": "greenhouse:stripe:8352145",
+  "source": "Greenhouse",
+  "company": "Stripe",
+  "title": "Data Insights Specialist",
+  "location": "Bangalore ",
+  "isRemote": false,
+  "country": null,
+  "url": "https://stripe.com/jobs/search?gh_jid=8352145",
+  "postedAt": "2026-12-10T01:22:00-05:00",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "Data pipelines",
+    "Analytics",
+    "Data modeling"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Lead data-driven initiatives and build scalable data solutions for Stripe's Customer Success team."
+  }
+ },
+ {
+  "uid": "greenhouse:mongodb:8333589",
+  "source": "Greenhouse",
+  "company": "MongoDB",
+  "title": "Application engineer",
+  "location": "Bengaluru",
+  "isRemote": false,
+  "country": null,
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8333589",
+  "postedAt": "2026-12-10T04:23:56-05:00",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "1",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Java",
+    "MongoDB",
+    "GenAI",
+    "Cloud",
+    "Agile"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Consultant delivering modernized cloud solutions for legacy SQL-based systems using MongoDB and GenAI."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000166462418",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "Reliability Engineer _CV",
+  "location": "Bengaluru, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166462418",
+  "postedAt": "2026-12-10T14:42:00.523Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "2",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Reliability Engineering",
+    "FMEA",
+    "DRBFM",
+    "Root Cause Analysis",
+    "8D",
+    "Thermal Analysis",
+    "Vibration Analysis"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Ensure automotive product durability through reliability analysis, testing, and risk management."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000166428059",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "Product Data & Change Management specialist (Power tools)",
+  "location": "hosur road bangalore, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166428059",
+  "postedAt": "2026-12-10T11:42:14.917Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "3",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "PDM",
+    "CAD",
+    "BOM",
+    "S4-Hana",
+    "GIS",
+    "Change Management"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Manage product data, BOM, and change processes across Bosch's power tools portfolio."
+  }
+ },
+ {
+  "uid": "smartrecruiters:LinkedIn3:744000166463066",
+  "source": "SmartRecruiters",
+  "company": "LinkedIn",
+  "title": "Enterprise Engineer (Workday Functional Benefits and HCM)",
+  "location": "Bengaluru, KA, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166463066",
+  "postedAt": "2026-12-10T14:48:05.295Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Workday",
+    "HCM",
+    "Benefits",
+    "Learning",
+    "Integration",
+    "Configuration",
+    "Troubleshooting",
+    "Vendor support"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Implement and support Workday HCM, Benefits, and Learning modules for LinkedIn employees."
+  }
+ },
+ {
+  "uid": "smartrecruiters:LinkedIn3:744000166373519",
+  "source": "SmartRecruiters",
+  "company": "LinkedIn",
+  "title": "Enterprise Engineer (Workday Functional HCM & Learning)",
+  "location": "Bengaluru, KA, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166373519",
+  "postedAt": "2026-12-10T05:33:43.756Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "1",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Workday",
+    "HCM",
+    "Benefits",
+    "Learning",
+    "Integration",
+    "Configuration",
+    "Troubleshooting",
+    "Vendor support"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Implement and support Workday HCM, Benefits, and Learning modules for LinkedIn employees."
+  }
+ },
+ {
+  "uid": "ashby:openai:92427d56-1621-4662-b71e-c1166f51e5ed",
+  "source": "Ashby",
+  "company": "Openai",
+  "title": "Applied Scientist, Life Sciences - Genomics",
+  "location": "San Francisco",
+  "isRemote": true,
+  "country": "United States",
+  "url": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
+  "applyUrl": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed/application",
+  "postedAt": "2026-12-10T16:04:30.262+00:00",
+  "salary": {
+   "min": 163000,
+   "max": 347000,
+   "currency": "USD",
+   "interval": "year"
+  },
+  "where": "remote",
+  "lpa": {
+   "min": 138.54999999999998,
+   "max": 294.95
+  },
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Genomics",
+    "Molecular biology",
+    "Chemistry",
+    "Drug discovery",
+    "Data analysis",
+    "Scientific workflows"
+   ],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Conduct original life sciences research using AI, building datasets and prototypes to improve model capabilities."
+  }
+ },
+ {
+  "uid": "ashby:openai:b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+  "source": "Ashby",
+  "company": "Openai",
+  "title": "Applied Scientist, Life Sciences - Medicinal Chemistry",
+  "location": "San Francisco",
+  "isRemote": true,
+  "country": "United States",
+  "url": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+  "applyUrl": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a/application",
+  "postedAt": "2026-12-10T16:04:32.126+00:00",
+  "salary": {
+   "min": 163000,
+   "max": 347000,
+   "currency": "USD",
+   "interval": "year"
+  },
+  "where": "remote",
+  "lpa": {
+   "min": 138.54999999999998,
+   "max": 294.95
+  },
+  "enriched": {
+   "id": "1",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Genomics",
+    "Molecular biology",
+    "Chemistry",
+    "Drug discovery",
+    "Data analysis",
+    "Scientific workflows"
+   ],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Conduct original life sciences research using AI, building datasets and prototypes to improve model capabilities."
+  }
+ },
+ {
+  "uid": "ashby:openai:537d8432-d351-4bc8-9243-d9c7a47e707c",
+  "source": "Ashby",
+  "company": "Openai",
+  "title": "Applied Scientist, Life Sciences - Microbiology",
+  "location": "San Francisco",
+  "isRemote": true,
+  "country": "United States",
+  "url": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c",
+  "applyUrl": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c/application",
+  "postedAt": "2026-12-10T16:04:34.322+00:00",
+  "salary": {
+   "min": 163000,
+   "max": 347000,
+   "currency": "USD",
+   "interval": "year"
+  },
+  "where": "remote",
+  "lpa": {
+   "min": 138.54999999999998,
+   "max": 294.95
+  },
+  "enriched": {
+   "id": "2",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Genomics",
+    "Molecular biology",
+    "Chemistry",
+    "Drug discovery",
+    "Data analysis",
+    "Scientific workflows"
+   ],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Conduct original life sciences research using AI, building datasets and prototypes to improve model capabilities."
+  }
+ },
+ {
+  "uid": "ashby:openai:fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+  "source": "Ashby",
+  "company": "Openai",
+  "title": "Applied Scientist, Life Sciences - Molecular Biology",
+  "location": "San Francisco",
+  "isRemote": true,
+  "country": "United States",
+  "url": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+  "applyUrl": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d/application",
+  "postedAt": "2026-12-10T16:04:15.273+00:00",
+  "salary": {
+   "min": 163000,
+   "max": 347000,
+   "currency": "USD",
+   "interval": "year"
+  },
+  "where": "remote",
+  "lpa": {
+   "min": 138.54999999999998,
+   "max": 294.95
+  },
+  "enriched": {
+   "id": "3",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Genomics",
+    "Molecular biology",
+    "Chemistry",
+    "Drug discovery",
+    "Data analysis",
+    "Scientific workflows"
+   ],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Conduct original life sciences research using AI, building datasets and prototypes to improve model capabilities."
+  }
+ },
+ {
+  "uid": "ashby:openai:92762061-bc95-4569-b55e-8e019ec09018",
+  "source": "Ashby",
+  "company": "Openai",
+  "title": "Applied Scientist, Life Sciences - Computational Chemistry",
+  "location": "San Francisco",
+  "isRemote": true,
+  "country": "United States",
+  "url": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018",
+  "applyUrl": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018/application",
+  "postedAt": "2026-12-10T16:04:36.276+00:00",
+  "salary": {
+   "min": 163000,
+   "max": 347000,
+   "currency": "USD",
+   "interval": "year"
+  },
+  "where": "remote",
+  "lpa": {
+   "min": 138.54999999999998,
+   "max": 294.95
+  },
+  "enriched": {
+   "id": "4",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Genomics",
+    "Molecular biology",
+    "Chemistry",
+    "Drug discovery",
+    "Data analysis",
+    "Scientific workflows"
+   ],
+   "remote_open_to_india": "yes",
+   "tech_role": true,
+   "summary": "Conduct original life sciences research using AI, building datasets and prototypes to improve model capabilities."
+  }
+ }
+]
