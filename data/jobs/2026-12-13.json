@@ -1,0 +1,81 @@
+[
+ {
+  "uid": "adzuna:6000596497",
+  "source": "Adzuna",
+  "company": "ALTRAIZE",
+  "title": "Node JS Developer",
+  "location": "Karnataka, India",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/6000596497?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-12T09:50:50Z",
+  "salary": {
+   "min": 2800000,
+   "max": 3200000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 28.000000000000004,
+   "max": 32
+  },
+  "enriched": {
+   "id": "0",
+   "level": "mid",
+   "yoe_min": 2,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Node.js",
+    "Express",
+    "React",
+    "JavaScript"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Full stack developer focused on Node.js backend and React frontend."
+  }
+ },
+ {
+  "uid": "adzuna:5999731531",
+  "source": "Adzuna",
+  "company": "NeoGenCode Technologies Pvt Ltd",
+  "title": "Data Scientist / AI Engineer (Python, ML & RAG)",
+  "location": "Pune, Maharashtra",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/5999731531?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-11T18:50:42Z",
+  "salary": {
+   "min": 2000000,
+   "max": 3000000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 20,
+   "max": 30.000000000000004
+  },
+  "enriched": {
+   "id": "1",
+   "level": "mid",
+   "yoe_min": 3,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "Machine learning",
+    "NLP",
+    "Generative AI",
+    "RAG"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build and deploy AI models using Python, ML, NLP, and RAG."
+  }
+ }
+]
