@@ -1,0 +1,175 @@
+[
+ {
+  "uid": "adzuna:6008299117",
+  "source": "Adzuna",
+  "company": "Cutshort Lightning",
+  "title": "ETL/Data Engineer",
+  "location": "Ghatkopar West, Mumbai",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/6008299117?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-17T18:49:13Z",
+  "salary": {
+   "min": 1000000,
+   "max": 2000000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 10,
+   "max": 20
+  },
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "ETL/Data Engineer role at Cutshort Lightning in Mumbai."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000167808616",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "ServiceNow AI Developer",
+  "location": "bengaluru, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167808616",
+  "postedAt": "2026-12-18T06:02:14.801Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "3",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "ServiceNow",
+    "AI",
+    "Generative AI",
+    "Azure OpenAI",
+    "OpenAI",
+    "Amazon Bedrock",
+    "Google Vertex AI",
+    "IntegrationHub",
+    "REST APIs",
+    "OAuth 2.0"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "ServiceNow AI Developer focusing on generative AI solutions."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000167807859",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "ServiceNow Developer – IT Operations Management (ITOM)",
+  "location": "bengaluru, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807859",
+  "postedAt": "2026-12-18T05:59:52.107Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "4",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "ServiceNow",
+    "ITOM",
+    "CMDB",
+    "CSDM",
+    "AIOps",
+    "IntegrationHub",
+    "API"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "ServiceNow Developer specializing in IT Operations Management and AI-driven automation."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000167807799",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "ServiceNow Developer – Hardware Asset Management (HAM)",
+  "location": "bengaluru, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167807799",
+  "postedAt": "2026-12-18T05:58:40.331Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "ServiceNow",
+    "Workflow Studio",
+    "Flow Designer",
+    "REST APIs",
+    "IntegrationHub",
+    "CMDB",
+    "Business Rules",
+    "Script Includes",
+    "Glide API",
+    "ACLs"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Develop and enhance ServiceNow Hardware Asset Management solutions for the hardware asset lifecycle."
+  }
+ },
+ {
+  "uid": "smartrecruiters:NielsenIQ:744000167821139",
+  "source": "SmartRecruiters",
+  "company": "NielsenIQ",
+  "title": "Software Engineer",
+  "location": "Chennai, TN, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167821139",
+  "postedAt": "2026-12-18T08:09:25.781Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "1",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "CI/CD",
+    "GitHub Actions",
+    "Linux",
+    "Unix",
+    "Oracle",
+    "SQL",
+    "Security",
+    "Containerization"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Support and enhance enterprise infrastructure and CI/CD pipelines for reliable software delivery."
+  }
+ }
+]
