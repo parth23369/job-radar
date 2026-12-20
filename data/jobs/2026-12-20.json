@@ -1,0 +1,82 @@
+[
+ {
+  "uid": "adzuna:6011846738",
+  "source": "Adzuna",
+  "company": "S2V Automation Pvt Ltd",
+  "title": "Embedded AI Engineer",
+  "location": "Bangalore, Karnataka",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/6011846738?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-20T09:50:30Z",
+  "salary": {
+   "min": 3000000,
+   "max": 4000000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 30.000000000000004,
+   "max": 40
+  },
+  "enriched": {
+   "id": "0",
+   "level": "mid",
+   "yoe_min": 3,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Embedded AI",
+    "Machine learning",
+    "Image Processing",
+    "Computer Vision",
+    "Edge AI"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Develop hardware-based Edge AI applications using AI, ML, image processing and computer vision."
+  }
+ },
+ {
+  "uid": "adzuna:6011188443",
+  "source": "Adzuna",
+  "company": "Wissen Technology",
+  "title": "Java Backend Developer",
+  "location": "Bangalore, Karnataka",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://www.adzuna.in/details/6011188443?utm_medium=api&utm_source=34681f6b",
+  "postedAt": "2026-12-19T18:46:41Z",
+  "salary": {
+   "min": 1500000,
+   "max": 3000000,
+   "currency": "INR",
+   "interval": "year",
+   "predicted": false
+  },
+  "where": "india",
+  "lpa": {
+   "min": 15.000000000000002,
+   "max": 30.000000000000004
+  },
+  "enriched": {
+   "id": "1",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Java",
+    "Spring",
+    "Spring Boot",
+    "Hibernate",
+    "Microservices"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build scalable backend services using Java, Spring Boot, and microservices."
+  }
+ }
+]
