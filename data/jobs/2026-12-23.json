@@ -1,0 +1,172 @@
+[
+ {
+  "uid": "greenhouse:gitlab:8924952002",
+  "source": "Greenhouse",
+  "company": "GitLab",
+  "title": "Associate Data Engineer",
+  "location": "Bangalore, India",
+  "isRemote": false,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924952002",
+  "postedAt": "2026-12-23T05:41:35-05:00",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "1",
+   "level": "entry",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Data Infrastructure",
+    "Pipelines",
+    "SaaS"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build, run, and maintain data infrastructure and pipelines that bring enterprise data into GitLab’s data platform."
+  }
+ },
+ {
+  "uid": "greenhouse:truveta:6304220004",
+  "source": "Greenhouse",
+  "company": "Truveta",
+  "title": "Software Engineer II, Data Processing",
+  "location": "Hyderabad, India",
+  "isRemote": false,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/truveta/jobs/6304220004",
+  "postedAt": "2026-12-22T10:35:56-05:00",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "2",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Data Platform",
+    "Pipelines",
+    "Processing Services",
+    "Queues",
+    "Schemas",
+    "Storage",
+    "Operational Tooling",
+    "Big Data",
+    "Distributed systems"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Own a subsystem of the data platform that ingests, processes, stores, and serves healthcare data at scale."
+  }
+ },
+ {
+  "uid": "smartrecruiters:BoschGroup:744000168678530",
+  "source": "SmartRecruiters",
+  "company": "Bosch Group",
+  "title": "Software Engineer_Full_Stack",
+  "location": "coimbatore, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
+  "postedAt": "2026-12-23T05:01:59.148Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "3",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Angular",
+    "Java",
+    ".Net",
+    "Python",
+    "SQL",
+    "MongoDB",
+    "RESTful API"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Develop and maintain front‑end applications and integrate them with back‑end services for the purchasing organization."
+  }
+ },
+ {
+  "uid": "smartrecruiters:TheNielsenCompany:3743990017600916",
+  "source": "SmartRecruiters",
+  "company": "The Nielsen Company",
+  "title": "Android Engineer - MTS 2/3",
+  "location": "Bengaluru, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017600916",
+  "postedAt": "2026-12-23T07:53:02.936Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "4",
+   "level": "mid",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Android",
+    "Mobile",
+    "CTV",
+    "Background Execution",
+    "Performance",
+    "Reliability",
+    "Device Integration",
+    "Data Collection"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Build new product capabilities for streaming measurement on mobile and connected TV platforms."
+  }
+ },
+ {
+  "uid": "smartrecruiters:Eurofins:744000168497077",
+  "source": "SmartRecruiters",
+  "company": "Eurofins",
+  "title": "Infrastructure Windows IT System Engineer",
+  "location": "Bengaluru, KA, IN",
+  "isRemote": false,
+  "country": "IN",
+  "url": "https://jobs.smartrecruiters.com/Eurofins/744000168497077",
+  "postedAt": "2026-12-22T11:07:50.169Z",
+  "salary": null,
+  "where": "india",
+  "lpa": null,
+  "enriched": {
+   "id": "0",
+   "level": "unknown",
+   "yoe_min": null,
+   "pay_lpa_min": null,
+   "pay_lpa_max": null,
+   "skills": [
+    "Microsoft Server",
+    "Azure",
+    "SCCM",
+    "ManageEngine Endpoint Central",
+    "Intune",
+    "M365",
+    "Windows"
+   ],
+   "remote_open_to_india": "unclear",
+   "tech_role": true,
+   "summary": "Supports and maintains Windows-based IT infrastructure and cloud services for Eurofins."
+  }
+ }
+]
